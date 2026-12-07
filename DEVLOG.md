@@ -2,6 +2,7 @@
 name: 질문연금술사 (질문 생성기)
 summary: 글·PDF·유튜브·웹 자료를 분석해 분석·종합·평가 수준의 핵심 질문을 만들고, 학생의 질문 능력을 진단하는 AI 앱
 status: paused
+type: web
 stack: [Python, Flask, OpenAI API, PyPDF2, YouTube Transcript API, Render]
 tool: Cursor
 portfolio: public
@@ -10,6 +11,7 @@ demo:
 
 <!--
 status    : idea | in-progress | paused | done
+type      : web (웹앱) | desktop (PC 프로그램) | both (둘 다) | mobile (휴대폰 앱)
 tool      : Claude Code | Antigravity | 둘 다
 portfolio : public | summary | hidden
 2026-12-07 저장소의 코드·개발 지침서(question_generator_gpts_guide.md)·커밋 기록을 바탕으로 정리한 기록이다.
